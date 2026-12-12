@@ -9,45 +9,13 @@
 <body>
   <canvas id="wallpaper" aria-label="ASCII Portrait"></canvas>
 
-  <!-- velocity.logs terminal (types itself out on load) -->
+  <!-- velocity.logs terminal  -->
   <div id="terminal" aria-hidden="true">
     <div id="terminal-bar"><i></i><i></i><i></i><span id="terminal-title">velocity.logs: zsh</span></div>
     <div id="terminal-body"></div>
   </div>
 
-  <!-- =====================================================================
-       PORTRAIT SETTINGS  (everything you may want to change is in this block)
-
-       CROP = which part of the photo is shown.
-         Four numbers  [x, y, width, height]  as fractions of the WHOLE photo (0 to 1):
-           x, y   = top-left corner of the part you want
-           width, height = size of that part
-         [0, 0, 1, 1]          -> the whole photo
-         [0.25, 0, 0.5, 1]     -> the middle half (left 25% and right 25% removed)
-         [0.3, 0.1, 0.6, 0.8]  -> a box starting 30% from the left, 10% from the top
-
-       EASIEST WAY: open  index.html?crop  (or press the C key), drag a box on the portrait,
-       press "Copy line", and paste it over the matching  crop: [...]  line below.
-       On a phone, open the page with ?crop added to the address.
-
-       DESKTOP vs MOBILE: wide screens use "desktop", tall screens (phones held upright)
-       use "mobile". So you can crop differently for each and it always fits the page.
-
-       FIT = how the cropped part fills the screen (it is zoomed to fit, no animation)
-         'cover'   -> fills the whole page, edges that don't fit are trimmed (default)
-         'contain' -> the whole cropped part is visible, black bars if shapes differ
-
-       ALIGN = [left-right, top-bottom], which side to keep when 'cover' trims.
-         [0.5, 0.5] center   [1, 1] bottom-right   [0, 0] top-left   [0.5, 0] keep the top
-
-       HOVER = the mouse / finger effect (same feel as the original).
-         radius          how wide the push area is (default 96)
-         strength        how strongly characters move away (default 1.3)
-         maxDisplacement how far a character may travel (default 30)
-         ripples         true = moving the cursor sends little ripple rings
-
-       TERMINAL = the small velocity.logs window.  show: false hides it.
-       ===================================================================== -->
+  
   <script>
     window.PORTRAIT_CONFIG = {
       desktop: {
